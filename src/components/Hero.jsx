@@ -11,9 +11,7 @@ const Hero = () => {
         backgroundPosition: "center",
       }}
     >
-      <div className="hero-content">
-        <button className="btn-hero">Shop Collection</button>
-      </div>
+      <div className="hero-content"></div>
     </section>
   );
 };
